@@ -48,7 +48,7 @@
     "vite": "^7.1.5"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@fontsource/space-grotesk": "^5.3.0",
     "lucide": "^1.47.0",
     "three": "^0.185.0"
